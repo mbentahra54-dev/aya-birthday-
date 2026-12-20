@@ -1,0 +1,9 @@
+Add your four photos to this folder with exactly these names:
+
+  photo1.jpg
+  photo2.jpg
+  photo3.jpg
+  photo4.jpg
+
+Portrait photos (taller than wide) look best. Until a photo is added,
+the gallery shows a soft placeholder frame instead.
