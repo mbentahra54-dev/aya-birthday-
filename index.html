@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#160B2B" />
+  <title>Aya's Birthday Surprise 💗🎀</title>
+  <meta name="description" content="A little magical birthday surprise made with love for Aya." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ BACKGROUND LAYERS ============ -->
+  <div class="nebula" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div id="floaters" aria-hidden="true"></div>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-heart">
+      <svg viewBox="0 0 32 29.6"><path d="M23.6 0c-3.4 0-6.3 2.7-7.6 5.6C14.7 2.7 11.8 0 8.4 0 3.8 0 0 3.8 0 8.4c0 9.4 9.5 11.9 16 21.2 6.1-9.3 16-12.1 16-21.2C32 3.8 28.2 0 23.6 0z"/></svg>
+    </div>
+    <p class="loader-text">Preparing a little magic for Aya<span class="dots"><i>.</i><i>.</i><i>.</i></span></p>
+  </div>
+
+  <!-- ============ SCREEN 1 : SECRET ENVELOPE ============ -->
+  <section class="screen" id="screen-envelope" aria-label="Secret envelope">
+    <div class="screen-inner">
+      <h1 class="hey reveal" style="--i:0">Hey Aya... 💗</h1>
+      <p class="hey-ar reveal" style="--i:1" lang="ar" dir="rtl">وااااا عندنا ليك مفاجأة صغيرة...</p>
+
+      <div class="envelope-stage reveal" style="--i:2">
+        <div class="envelope-glow"></div>
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the envelope">
+          <div class="env-back"></div>
+          <div class="env-letter">
+            <span class="env-letter-line"></span>
+            <span class="env-letter-line"></span>
+            <span class="env-letter-line short"></span>
+            <span class="env-letter-heart">💗</span>
+          </div>
+          <div class="env-front">
+            <span class="env-name">Aya</span>
+          </div>
+          <div class="env-flap"></div>
+          <div class="env-seal">
+            <svg viewBox="0 0 32 29.6"><path d="M23.6 0c-3.4 0-6.3 2.7-7.6 5.6C14.7 2.7 11.8 0 8.4 0 3.8 0 0 3.8 0 8.4c0 9.4 9.5 11.9 16 21.2 6.1-9.3 16-12.1 16-21.2C32 3.8 28.2 0 23.6 0z"/></svg>
+            <span>A</span>
+          </div>
+        </div>
+        <p class="envelope-hint" id="envelopeHint">open it, beautiful ✨</p>
+      </div>
+
+      <button class="btn reveal" style="--i:3" id="btnOpen" type="button">Open Your Surprise 💌</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 2 : BIRTHDAY LETTER ============ -->
+  <section class="screen" id="screen-letter" aria-label="Birthday letter">
+    <div class="screen-inner">
+      <article class="paper">
+        <span class="paper-deco deco-tl">🎀</span>
+        <span class="paper-deco deco-tr">🦋</span>
+        <span class="paper-deco deco-bl">💗</span>
+        <span class="paper-deco deco-br">🦋</span>
+
+        <h2 class="paper-title reveal" style="--i:0">HAPPYYY BIRTHDAY TO MY AYOYA 🎂💗🎀</h2>
+        <div class="paper-divider reveal" style="--i:1"><span>♥</span></div>
+
+        <div class="paper-body" lang="ar" dir="rtl">
+          <p class="reveal" style="--i:2">وااااا أخيراً جا النهار اللي تزادت فيه هاد الكارثة الزوينة 😭❤️</p>
+          <p class="reveal" style="--i:3">اليوم خاص العالم كامل يحتافل بيك حيث ماشي كل نهار كتزاد فيه وحدة بحالك وحدة فيها شوية ديال الجنون، شوية ديال التخربيق بزاف ديال الضحك، وقلب زوين ما كيتعوضش 🥹😂</p>
+          <p class="reveal" style="--i:4">بغيت نقول ليك بلي مهما ضحكنا وتخربقنا وتخاصمنا على أتفه الأسباب، راكي من الناس اللي عندهم بلاصة خاصة فقلبي وكنفرح بزاف حيث عندي صديقة بحالك فحياتي.</p>
+          <p class="reveal" style="--i:5">شكراً على كل ضحكة كل هضرة كل موقف زوين وحتى داكشي اللي ما عندو حتى معنى وكنلقاو راسنا ميتين بالضحك عليه 😂❤️‍🩹</p>
+          <p class="reveal" style="--i:6">كنتمنا ليك من قلبي تكون هاد السنة أحسن من جميع السنوات اللي دازو وتحققي كلشي اللي كتحلمي بيه وتبقى الضحكة ديما مرسومة على وجهك وما تشوفي غير الخير والفرحة.</p>
+          <p class="reveal" style="--i:7">وإلى جا شي نهار وحسيتي براسك ماشي بخير تذكري بلي كاينة وحدة كتفرح لفرحك وكتهمها سعادتك بزاف ❤️</p>
+          <p class="reveal" style="--i:8">وبالمناسبة بغيتك تعرفي بلي ما عندكش الحق تبدلي عليا ولا تنسايني ♥️</p>
+        </div>
+
+        <p class="paper-sign reveal" style="--i:9" lang="en" dir="ltr">
+          LOVE YOU SOOO MUCH MY GIRL, MY PARTNER IN CRIME, <span class="glow-name">MY LITTLE CRAZY AYA</span> 🫂
+        </p>
+        <div class="paper-end reveal" style="--i:10"><span class="beating-heart">💗</span></div>
+      </article>
+
+      <button class="btn reveal" style="--i:11" id="btnToCake" type="button">Open My Birthday Gift 🎁</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 3 : BIRTHDAY CAKE ============ -->
+  <section class="screen" id="screen-cake" aria-label="Birthday cake">
+    <div class="screen-inner">
+      <h2 class="title reveal" style="--i:0">WAIT AYA... THERE'S MORE! <span class="emo">🥹</span></h2>
+      <p class="subtitle reveal" style="--i:1">close your eyes, think of something beautiful</p>
+
+      <div class="cake-stage reveal" style="--i:2">
+        <div class="cake-glow"></div>
+        <div class="cake" id="cake">
+          <div class="candles">
+            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+            <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+          </div>
+          <div class="tier tier-top"><span class="tier-text">AYA</span></div>
+          <div class="tier tier-bottom">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <div class="plate"></div>
+        </div>
+      </div>
+
+      <button class="btn reveal" style="--i:3" id="btnWish" type="button">MAKE A WISH 🎂</button>
+      <p class="wish-note" id="wishNote">✨ your wish is on its way to the stars ✨</p>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 4 : PHOTO MEMORIES ============ -->
+  <section class="screen" id="screen-gallery" aria-label="Photo memories">
+    <div class="screen-inner wide">
+      <h2 class="title reveal" style="--i:0">Our Little Memories <span class="emo">📸💗</span></h2>
+      <p class="subtitle reveal" style="--i:1">tiny moments I never want to forget</p>
+
+      <!-- To change a photo: replace the file in assets/images/ (keep the same name) -->
+      <div class="gallery">
+        <figure class="frame reveal" style="--i:2; --tilt:-2.5deg">
+          <div class="frame-photo">
+            <img src="assets/images/photo1.jpg" alt="Memory with Aya 1" />
+            <div class="frame-empty"><span>📷</span><small>photo1.jpg</small></div>
+          </div>
+          <figcaption>The day we couldn't stop laughing 😂</figcaption>
+        </figure>
+        <figure class="frame reveal" style="--i:3; --tilt:2deg">
+          <div class="frame-photo">
+            <img src="assets/images/photo2.jpg" alt="Memory with Aya 2" />
+            <div class="frame-empty"><span>📷</span><small>photo2.jpg</small></div>
+          </div>
+          <figcaption>Partners in crime, always 💗</figcaption>
+        </figure>
+        <figure class="frame reveal" style="--i:4; --tilt:1.5deg">
+          <div class="frame-photo">
+            <img src="assets/images/photo3.jpg" alt="Memory with Aya 3" />
+            <div class="frame-empty"><span>📷</span><small>photo3.jpg</small></div>
+          </div>
+          <figcaption>Our crazy little moments 🎀</figcaption>
+        </figure>
+        <figure class="frame reveal" style="--i:5; --tilt:-1.5deg">
+          <div class="frame-photo">
+            <img src="assets/images/photo4.jpg" alt="Memory with Aya 4" />
+            <div class="frame-empty"><span>📷</span><small>photo4.jpg</small></div>
+          </div>
+          <figcaption>Forever my favourite person 🦋</figcaption>
+        </figure>
+      </div>
+
+      <button class="btn reveal" style="--i:6" id="btnToFinal" type="button">One Last Surprise ✨</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 5 : FINAL SURPRISE ============ -->
+  <section class="screen" id="screen-final" aria-label="Final surprise">
+    <div class="screen-inner">
+      <div class="galaxy-wrap">
+        <canvas id="galaxy" role="img" aria-label="A galaxy of stars that turns into the name AYA"></canvas>
+      </div>
+
+      <div class="spin-box" id="spinBox">
+        <p class="spin-hint">spin the galaxy</p>
+        <button class="btn btn-small" id="btnSpin" type="button">Tap! ✨</button>
+      </div>
+
+      <div class="final-text" id="finalText">
+        <h2 class="final-title">HAPPY BIRTHDAY MY AYOYA! <span class="emo">🎂💗</span></h2>
+        <p class="final-msg" lang="ar" dir="rtl">نتمنى ليك أيام كلها فرحة، ضحك، نجاح وذكريات زوينة. وتبقي ديما هاد الكارثة الزوينة اللي كنعرف ونحب! ❤️</p>
+        <button class="btn" id="btnReplay" type="button">REPLAY OUR LITTLE MAGIC ✨</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCap"></p>
+  </div>
+
+  <!-- ============ FIREWORKS LAYER ============ -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- ============ MUSIC PLAYER ============ -->
+  <!-- To change the song: replace assets/music/birthday.mp3 (keep the same name) -->
+  <audio id="music" src="assets/music/birthday.mp3" loop preload="auto"></audio>
+  <div class="player" id="player">
+    <button class="player-btn" id="musicToggle" type="button" aria-label="Play music" title="Play / pause music">
+      <svg class="ico ico-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      <svg class="ico ico-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    </button>
+    <div class="player-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <input class="player-vol" id="musicVolume" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Music volume" />
+    <button class="player-btn ghost" id="musicMute" type="button" aria-label="Mute music" title="Mute / unmute">
+      <svg class="ico ico-vol" viewBox="0 0 24 24"><path d="M3 10v4h4l5 5V5L7 10H3zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+      <svg class="ico ico-mute" viewBox="0 0 24 24"><path d="M3 10v4h4l5 5V5L7 10H3zm18.3-.9-1.4-1.4L17 10.6l-2.9-2.9-1.4 1.4 2.9 2.9-2.9 2.9 1.4 1.4 2.9-2.9 2.9 2.9 1.4-1.4-2.9-2.9z"/></svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
